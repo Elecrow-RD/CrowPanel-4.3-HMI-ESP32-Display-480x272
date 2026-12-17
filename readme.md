@@ -1,4 +1,4 @@
-### 1, Product picture
+<img width="1012" height="877" alt="image" src="https://github.com/user-attachments/assets/3382c44c-f66b-4b24-8dba-b5bf4ab9291a" />### 1, Product picture
 
 ![4.3_hmi_esp32_display](./4.3_hmi_esp32_display.jpg)
 
@@ -13,6 +13,8 @@
 
 **Version 2.0** upgrades the automatic download feature from Version 1.0.
 
+**Version 2.1** 
+The new version has been optimized, but the code is still the same as in the previous version.
 
 ### 3, product information
 
