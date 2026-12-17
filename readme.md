@@ -1,4 +1,3 @@
-<img width="1012" height="877" alt="image" src="https://github.com/user-attachments/assets/3382c44c-f66b-4b24-8dba-b5bf4ab9291a" />### 1, Product picture
 
 ![4.3_hmi_esp32_display](./4.3_hmi_esp32_display.jpg)
 
